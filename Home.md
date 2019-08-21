@@ -1,5 +1,7 @@
 Welcome to the Autoticket wiki!
 
+等待添加其他说明……
+
 本代码中用到的title如下：
 
 1. '大麦网-全球演出赛事官方购票平台' # 大麦网官网标题
